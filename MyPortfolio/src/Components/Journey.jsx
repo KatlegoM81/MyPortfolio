@@ -1,6 +1,7 @@
 const milestones = [
   {
     year: "2019",
+    icon: "📚",
     type: "Matric",
     title: "Kwa-dukathole Comprehensive School",
     subtitle: "Foundation",
@@ -8,6 +9,7 @@ const milestones = [
   },
   {
     year: "2021",
+    icon: "🎓",
     type: "BA in Psychology",
     title: "University of Johannesburg",
     subtitle: "Human Understanding",
@@ -16,6 +18,7 @@ const milestones = [
 
   {
     year: "2024",
+    icon: "💻",
     type: "Discovery",
     title: "Self-Taught Programming Journey",
     subtitle: "System Understanding",
@@ -24,6 +27,7 @@ const milestones = [
 
   {
     year: "2025",
+    icon: "🚀",
     type: "Professional Growth",
     title: "Sharpening My Focus",
     subtitle: "FNB App Academy & Shaper Full Stack Learnership",
@@ -50,7 +54,10 @@ export default function Journey() {
             <div className="timeline-content">
               <div className="timeline-meta">
                 <span className="timeline-year">{milestone.year}</span>
-                <span>{milestone.type}</span>
+                <span className="timeline-type">
+                  <span aria-hidden="true">{milestone.icon}</span>
+                  <span>{milestone.type}</span>
+                </span>
               </div>
               <h3>{milestone.title}</h3>
               <h4>{milestone.subtitle}</h4>

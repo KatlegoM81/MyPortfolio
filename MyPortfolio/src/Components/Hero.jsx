@@ -19,7 +19,10 @@ export default function Hero() {
   }, [roles.length]);
   return (
     <section className="hero" id="top">
-      <p className="badge">Open to opportunities</p>
+      <p className="badge">
+        <span aria-hidden="true">✨</span>
+        <span>Open to opportunities</span>
+      </p>
       <h1>
         Hi, I'm <span>Katlego</span>
       </h1>
